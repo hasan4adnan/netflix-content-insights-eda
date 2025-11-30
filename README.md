@@ -142,19 +142,13 @@ Examines relationships among numerical features.
 git clone https://github.com/yourusername/netflix-eda.git
 ```
 
-2. Install required Python libraries
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Open the Jupyter Notebook
+2. Open the Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-4. Run the notebook cell by cell for a full walkthrough.
+3. Run the notebook cell by cell for a full walkthrough.
 
 ---
 
