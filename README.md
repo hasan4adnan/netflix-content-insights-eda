@@ -1,5 +1,9 @@
 # 📺 Netflix Movies & TV Shows — Exploratory Data Analysis (EDA)
 
+
+![BrandAssets_Logos_01-Wordmark](https://github.com/user-attachments/assets/96d5ed29-9707-42b3-aca2-c4109872135f)
+
+
 This project presents a comprehensive exploratory data analysis (EDA) of Netflix's catalog of movies and TV shows.  
 
 By examining the structure, distribution, and characteristics of the dataset, this analysis highlights key insights about Netflix's global content strategy, genre diversity, and yearly trends.
